@@ -1,0 +1,21 @@
+{
+  "name": "@manager/backend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "encore run --listen=127.0.0.1:4000",
+    "mcp": "tsx manager/mcp.ts",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@manager/contracts": "0.0.0",
+    "encore.dev": "1.57.4"
+  },
+  "devDependencies": {
+    "@types/node": "25.8.0",
+    "tsx": "4.22.1",
+    "typescript": "6.0.3"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "manager-web",
+  "private": true,
+  "version": "0.0.0",
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "overrides": {
+    "next": {
+      "postcss": "8.5.10"
+    }
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "doctor": "node scripts/dev.mjs --check",
+    "dev:backend": "npm --workspace @manager/backend run dev",
+    "dev:web": "npm --workspace @manager/web run dev",
+    "build:web": "npm --workspace @manager/web run build",
+    "typecheck": "npm --workspaces --if-present run typecheck",
+    "test": "npm --workspaces --if-present run test"
+  }
+}

@@ -1,0 +1,10 @@
+.data/
+.encore/
+apps/backend/.encore/
+apps/backend/encore.gen/
+node_modules/
+.next/
+dist/
+coverage/
+*.tsbuildinfo
+.DS_Store
