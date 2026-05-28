@@ -322,6 +322,18 @@ MCP resources:
 - `manager://work-items/queue`
 - `manager://work-item/{workItemId}`
 
+## Codex Skill
+
+This repository includes an installable Codex skill for Manager WorkItem operations at `skills/manager`.
+
+Example Codex prompt:
+
+```text
+Use $skill-installer to install the Manager skill from https://github.com/jmillpps/manager-web/tree/main/skills/manager
+```
+
+Restart Codex after installing the skill.
+
 ## Web UI
 
 The web app is a dense nested table for visibility and inspection. It shows:
